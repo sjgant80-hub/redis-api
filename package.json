@@ -1,0 +1,15 @@
+{
+  "name": "@ai-native-solutions/redis-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP proxy for Redis · sovereign estate wrapper · docs: https://redis.io/docs/latest/develop/reference/",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/redis-api.git"
+  }
+}
